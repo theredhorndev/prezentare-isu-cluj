@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISU Cluj – raioane de intervenție</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <h1>ISU „Avram Iancu” Cluj</h1>
+      <p>Raioanele de intervenție și activitatea subunităților</p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="seg" id="years" role="group" aria-label="Anul"></div>
+    <div class="seg" id="mode" role="group" aria-label="Valori">
+      <button data-mode="abs" class="on">Absolut</button>
+      <button data-mode="pop">la 1.000 loc.</button>
+    </div>
+    <button class="icon" id="fs" title="Ecran complet (F)" aria-label="Ecran complet">⤢</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="side left">
+    <div class="side-head">
+      <h2>Subunități</h2>
+      <button class="link" id="home">Tot județul</button>
+    </div>
+    <nav id="units"></nav>
+  </aside>
+
+  <section class="mapwrap" id="mapwrap">
+    <svg id="map" aria-label="Harta raioanelor de intervenție"></svg>
+    <div id="labels" class="labels"></div>
+    <div id="tip" class="tip" hidden></div>
+    <div class="legend" id="legend"></div>
+    <article class="card" id="card"></article>
+    <button class="cardbtn" id="cardbtn" title="Arată statisticile (S)">‹ Statistici</button>
+    <div class="strip" id="strip"></div>
+    <div class="stepper" id="stepper" hidden></div>
+  </section>
+
+  <aside class="side right">
+    <div class="side-head col"><h2>Tipuri de intervenție</h2><p class="who" id="types-who"></p></div>
+    <nav id="types"></nav>
+    <p class="hint">← → / clicker: pasul următor (județ, detașamente, subunități) · Esc județul · S detalii · F ecran complet</p>
+  </aside>
+</main>
+
+<script src="date-raioane.js"></script>
+<script src="date-statistici.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

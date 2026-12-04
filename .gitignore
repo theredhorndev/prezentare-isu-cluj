@@ -1,0 +1,7 @@
+# fisierul intern cu raioanele (nu se publica)
+*.xls
+*.xlsx
+# limitele UAT descarcate (~120 MB)
+*.geojson
+.DS_Store
+__pycache__/
